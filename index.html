@@ -1,0 +1,1709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>子与毋欲_原创视频内容社区_品牌官方影像门户</title>
+<meta name="description" content="子与毋欲官方网站，专注情感故事与真实影像的原创视频品牌，为创作者搭建高品质内容生态与社区互动平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b2f'/%3E%3Cpath d='M24 20v24l20-12z' fill='%23f4b860'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23e05a47'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1b1b2f;
+    --ink-soft:#3a3a52;
+    --paper:#faf7f2;
+    --paper-warm:#f3ece2;
+    --line:#e2d8c9;
+    --accent:#e05a47;
+    --accent-soft:#f4b860;
+    --teal:#2f7d78;
+    --muted:#7a7267;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(27,27,47,.10);
+    --sticky-h:104px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h);}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  h1,h2,h3,h4{margin:0;line-height:1.3;}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding:0;list-style:none;}
+
+  .wrap{width:min(1180px,calc(100% - 48px));margin:0 auto;}
+  @media(max-width:640px){.wrap{width:calc(100% - 32px);}}
+
+  /* ============ 吸顶区：公告条 + 页头 ============ */
+  .sticky-shell{
+    position:sticky;top:0;z-index:80;
+    background:var(--paper);
+    box-shadow:0 1px 0 var(--line);
+  }
+  .notice-bar{
+    background:var(--ink);
+    color:#f5efe6;
+    font-size:13px;
+  }
+  .notice-bar .wrap{
+    display:flex;align-items:center;gap:12px;
+    min-height:38px;padding:6px 0;
+    overflow:hidden;
+  }
+  .notice-tag{
+    flex:0 0 auto;
+    background:var(--accent);
+    color:#fff;
+    font-size:11px;letter-spacing:.12em;
+    padding:2px 9px;border-radius:99px;
+    font-weight:600;
+  }
+  .notice-text{
+    flex:1 1 auto;min-width:0;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    color:#e8dfd2;
+  }
+  .notice-text b{color:var(--accent-soft);font-weight:600;}
+  .notice-link{
+    flex:0 0 auto;font-size:12px;color:var(--accent-soft);
+    border-bottom:1px solid transparent;transition:border-color .2s;
+  }
+  .notice-link:hover{border-color:var(--accent-soft);}
+  @media(max-width:640px){.notice-link{display:none;}}
+
+  header.site-head{background:var(--paper);}
+  .head-inner{
+    display:flex;align-items:center;gap:28px;
+    min-height:66px;padding:8px 0;
+  }
+  .brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;}
+  .brand-mark{
+    width:38px;height:38px;border-radius:11px;
+    background:var(--ink);
+    display:grid;place-items:center;
+    color:var(--accent-soft);
+  }
+  .brand-mark svg{width:18px;height:18px;}
+  .brand-name{font-size:19px;font-weight:700;letter-spacing:.04em;}
+  .brand-sub{display:block;font-size:10px;color:var(--muted);letter-spacing:.22em;font-weight:400;}
+  .nav{flex:1 1 auto;display:flex;gap:22px;font-size:14.5px;color:var(--ink-soft);}
+  .nav a{
+    position:relative;padding:6px 0;transition:color .2s;
+    white-space:nowrap;
+  }
+  .nav a::after{
+    content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+    background:var(--accent);transition:right .25s ease;
+  }
+  .nav a:hover{color:var(--ink);}
+  .nav a:hover::after{right:0;}
+
+  .head-tools{display:flex;align-items:center;gap:12px;flex:0 0 auto;}
+  .search-box{
+    display:flex;align-items:center;gap:8px;
+    background:var(--paper-warm);
+    border:1px solid var(--line);
+    border-radius:99px;
+    padding:6px 8px 6px 14px;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(224,90,71,.12);}
+  .search-box input{
+    border:0;background:transparent;outline:none;
+    font-size:13.5px;width:150px;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#a89f92;}
+  .search-box button{
+    border:0;background:var(--ink);color:#fff;
+    width:28px;height:28px;border-radius:50%;
+    display:grid;place-items:center;font-size:12px;
+    transition:background .2s;
+  }
+  .search-box button:hover{background:var(--accent);}
+  .btn-ghost{
+    border:1px solid var(--ink);border-radius:99px;
+    background:transparent;color:var(--ink);
+    padding:8px 18px;font-size:13.5px;font-weight:600;
+    transition:.2s;
+  }
+  .btn-ghost:hover{background:var(--ink);color:#fff;}
+  .nav-toggle{
+    display:none;
+    border:1px solid var(--line);background:var(--paper-warm);
+    border-radius:10px;width:40px;height:40px;
+    place-items:center;
+  }
+  .nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+  .nav-toggle span::before,.nav-toggle span::after{
+    content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+  }
+  .nav-toggle span::before{top:-6px;}
+  .nav-toggle span::after{top:6px;}
+
+  @media(max-width:940px){
+    .nav{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;gap:0;
+      background:var(--paper);border-top:1px solid var(--line);
+      padding:8px 24px 18px;box-shadow:var(--shadow);
+    }
+    .nav.open{display:flex;}
+    .nav a{padding:12px 0;border-bottom:1px dashed var(--line);}
+    .nav-toggle{display:grid;}
+    .head-inner{position:relative;flex-wrap:wrap;}
+    .search-box input{width:110px;}
+  }
+  @media(max-width:640px){
+    .btn-ghost{display:none;}
+    .search-box{order:3;width:100%;}
+    .search-box input{flex:1 1 auto;width:auto;}
+    .head-inner{gap:14px;padding:10px 0;}
+  }
+
+  /* ============ 通用元素 ============ */
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;letter-spacing:.2em;color:var(--teal);
+    font-weight:600;text-transform:uppercase;
+  }
+  .eyebrow::before{
+    content:"";width:22px;height:1px;background:var(--teal);display:inline-block;
+  }
+  .sec{padding:74px 0;}
+  .sec-tight{padding:52px 0;}
+  .sec-head{margin-bottom:38px;max-width:760px;}
+  .sec-head h2{
+    font-size:clamp(24px,3.2vw,34px);
+    margin:14px 0 12px;letter-spacing:.01em;
+  }
+  .sec-head p{color:var(--ink-soft);font-size:15.5px;margin:0;}
+  .sec-alt{background:var(--paper-warm);}
+  .sec-dark{background:var(--ink);color:#efe8dc;}
+  .sec-dark .sec-head p{color:#c3bbae;}
+  .sec-dark .eyebrow{color:var(--accent-soft);}
+  .sec-dark .eyebrow::before{background:var(--accent-soft);}
+
+  .btn-main{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--accent);color:#fff;
+    border:0;border-radius:99px;
+    padding:13px 26px;font-size:14.5px;font-weight:600;
+    transition:transform .2s,box-shadow .2s,background .2s;
+    box-shadow:0 8px 22px rgba(224,90,71,.28);
+  }
+  .btn-main:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,90,71,.34);}
+  .btn-line{
+    display:inline-flex;align-items:center;gap:9px;
+    background:transparent;color:var(--ink);
+    border:1.5px solid var(--ink);border-radius:99px;
+    padding:12px 24px;font-size:14.5px;font-weight:600;
+    transition:.2s;
+  }
+  .btn-line:hover{background:var(--ink);color:#fff;}
+  .sec-dark .btn-line{border-color:#efe8dc;color:#efe8dc;}
+  .sec-dark .btn-line:hover{background:#efe8dc;color:var(--ink);}
+
+  /* ============ 首屏 6:4 大幅图文 ============ */
+  .hero{
+    padding:56px 0 70px;
+    background:
+      radial-gradient(900px 420px at 84% 6%,rgba(244,184,96,.24),transparent 62%),
+      radial-gradient(620px 380px at 4% 90%,rgba(47,125,120,.14),transparent 66%),
+      var(--paper);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);
+    gap:56px;align-items:center;
+  }
+  .hero-copy h1{
+    font-size:clamp(38px,5.6vw,64px);
+    letter-spacing:.02em;font-weight:800;
+    margin:16px 0 8px;
+  }
+  .hero-copy h1 .hl{
+    color:var(--accent);
+    position:relative;
+    white-space:nowrap;
+  }
+  .hero-copy h1 .hl::after{
+    content:"";position:absolute;left:2%;right:2%;bottom:6px;height:9px;
+    background:rgba(244,184,96,.42);z-index:-1;border-radius:3px;
+  }
+  .hero-lead{
+    font-size:clamp(17px,2vw,21px);
+    color:var(--ink-soft);font-weight:600;margin:0 0 18px;
+  }
+  .hero-desc{
+    font-size:15.5px;color:var(--ink-soft);max-width:560px;
+  }
+  .hero-desc strong{color:var(--ink);}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 34px;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;border-top:1px solid var(--line);padding-top:24px;
+    max-width:560px;
+  }
+  .stat-num{
+    font-size:clamp(22px,2.6vw,30px);font-weight:800;
+    color:var(--ink);letter-spacing:.01em;line-height:1.1;
+  }
+  .stat-num em{font-style:normal;color:var(--accent);font-size:.62em;margin-left:2px;}
+  .stat-label{font-size:12.5px;color:var(--muted);margin-top:6px;letter-spacing:.04em;}
+
+  .hero-visual{position:relative;}
+  .hero-frame{
+    border-radius:22px;overflow:hidden;
+    box-shadow:0 26px 60px rgba(27,27,47,.20);
+    border:1px solid rgba(27,27,47,.06);
+    background:#22213a;
+  }
+  .hero-frame svg{display:block;width:100%;height:auto;}
+  .hero-badge{
+    position:absolute;left:-16px;bottom:26px;
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:14px;padding:12px 16px;
+    box-shadow:var(--shadow);max-width:230px;
+  }
+  .hero-badge b{display:block;font-size:13px;letter-spacing:.04em;}
+  .hero-badge span{font-size:12px;color:var(--muted);}
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px;}
+    .hero-badge{left:12px;bottom:12px;}
+  }
+
+  /* ============ 关键词解析 深度板块 ============ */
+  .deep-grid{
+    display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);
+    gap:52px;align-items:start;
+  }
+  .deep-aside{
+    position:sticky;top:calc(var(--sticky-h) + 20px);
+    background:var(--paper-warm);border:1px solid var(--line);
+    border-radius:var(--radius);padding:26px;
+  }
+  .deep-aside h3{font-size:18px;margin-bottom:10px;}
+  .deep-aside p{font-size:13.5px;color:var(--muted);margin:0 0 16px;}
+  .deep-aside ul{display:grid;gap:10px;font-size:13.5px;}
+  .deep-aside li{
+    display:flex;gap:10px;align-items:flex-start;
+    padding-bottom:10px;border-bottom:1px dashed var(--line);
+  }
+  .deep-aside li:last-child{border-bottom:0;padding-bottom:0;}
+  .deep-aside li b{color:var(--accent);font-size:12px;flex:0 0 auto;padding-top:2px;}
+  .deep-body h2{margin-bottom:20px;}
+  .deep-body h3{
+    font-size:19px;margin:30px 0 10px;
+    padding-left:14px;border-left:4px solid var(--accent-soft);
+  }
+  .deep-body h3:first-of-type{margin-top:6px;}
+  .deep-body p{font-size:15.3px;color:var(--ink-soft);}
+  .deep-body p strong{color:var(--ink);}
+  .deep-quote{
+    margin:24px 0;padding:22px 24px;
+    background:#fff;border-left:4px solid var(--teal);
+    border-radius:0 12px 12px 0;font-size:14.5px;color:var(--ink-soft);
+    box-shadow:0 6px 18px rgba(27,27,47,.05);
+  }
+  .deep-quote b{color:var(--teal);}
+  @media(max-width:900px){
+    .deep-grid{grid-template-columns:minmax(0,1fr);gap:34px;}
+    .deep-aside{position:static;}
+  }
+
+  /* ============ 焦点 / 视频大卡 + 列表 ============ */
+  .focus-grid{
+    display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);
+    gap:30px;align-items:start;
+  }
+  .card-big{
+    background:#fff;border:1px solid var(--line);border-radius:18px;
+    overflow:hidden;transition:transform .25s,box-shadow .25s;
+  }
+  .card-big:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#26243e;}
+  .thumb svg{width:100%;height:100%;display:block;}
+  .thumb-tag{
+    position:absolute;top:12px;left:12px;
+    background:rgba(27,27,47,.82);color:#fff;
+    font-size:11px;letter-spacing:.08em;padding:4px 10px;border-radius:99px;
+    backdrop-filter:blur(4px);
+  }
+  .play-dot{
+    position:absolute;right:12px;bottom:12px;
+    width:44px;height:44px;border-radius:50%;
+    background:rgba(250,247,242,.92);color:var(--ink);
+    display:grid;place-items:center;font-size:14px;
+    box-shadow:0 4px 14px rgba(0,0,0,.24);
+  }
+  .card-big-body{padding:22px 24px 24px;}
+  .card-big-body h3{font-size:21px;margin-bottom:10px;}
+  .card-big-body p{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px;}
+  .meta-line{
+    display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+    font-size:12.5px;color:var(--muted);
+  }
+  .meta-line .author{color:var(--ink);font-weight:600;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px;}
+  .tag{
+    font-size:11.5px;padding:3px 10px;border-radius:99px;
+    background:var(--paper-warm);color:var(--teal);
+    border:1px solid var(--line);letter-spacing:.03em;
+  }
+  .act-row{display:flex;flex-wrap:wrap;gap:8px;}
+  .act{
+    display:inline-flex;align-items:center;gap:6px;
+    border:1px solid var(--line);background:transparent;
+    border-radius:99px;padding:6px 13px;
+    font-size:12.5px;color:var(--ink-soft);
+    transition:.18s;
+  }
+  .act:hover{border-color:var(--accent);color:var(--accent);}
+  .act.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .act.on.heart{background:var(--accent);}
+  .act .ic{font-size:13px;line-height:1;}
+
+  .side-list{display:grid;gap:14px;}
+  .list-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;transition:border-color .2s,transform .2s;
+  }
+  .list-item:hover{border-color:var(--accent-soft);transform:translateX(3px);}
+  .list-item h4{font-size:15.5px;margin-bottom:6px;}
+  .list-item p{font-size:13px;color:var(--muted);margin:0 0 10px;line-height:1.65;}
+  .list-meta{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted);}
+  .list-meta span:first-child{color:var(--teal);font-weight:600;}
+  @media(max-width:900px){
+    .focus-grid{grid-template-columns:minmax(0,1fr);}
+  }
+
+  /* ============ 专题 ============ */
+  .topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .topic{
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:24px 22px;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .topic:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent-soft);}
+  .topic-flag{
+    font-size:11px;letter-spacing:.14em;color:var(--accent);font-weight:700;
+    margin-bottom:10px;
+  }
+  .topic h3{font-size:18px;margin-bottom:8px;}
+  .topic > p{font-size:13.5px;color:var(--muted);margin-bottom:16px;}
+  .topic ol{display:grid;gap:9px;margin-bottom:18px;counter-reset:t;}
+  .topic ol li{
+    counter-increment:t;font-size:13.2px;color:var(--ink-soft);
+    display:flex;gap:9px;line-height:1.55;
+  }
+  .topic ol li::before{
+    content:counter(t,decimal-leading-zero);
+    color:var(--teal);font-weight:700;font-size:11px;flex:0 0 auto;padding-top:3px;
+  }
+  .topic-status{
+    margin-top:auto;font-size:12px;color:var(--muted);
+    border-top:1px dashed var(--line);padding-top:12px;
+    display:flex;justify-content:space-between;gap:8px;
+  }
+  .topic-status b{color:var(--teal);font-weight:600;}
+  @media(max-width:900px){.topics{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media(max-width:640px){.topics{grid-template-columns:minmax(0,1fr);}}
+
+  /* ============ 作者 双列简介 ============ */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .author{
+    display:grid;grid-template-columns:74px minmax(0,1fr);gap:18px;
+    background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:22px;transition:box-shadow .22s,transform .22s;
+  }
+  .author:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .avatar{
+    width:74px;height:74px;border-radius:50%;
+    display:grid;place-items:center;
+    font-size:24px;font-weight:800;color:#fff;
+    letter-spacing:.02em;
+  }
+  .a1{background:linear-gradient(140deg,#e05a47,#f4b860);}
+  .a2{background:linear-gradient(140deg,#2f7d78,#5fb8a8);}
+  .a3{background:linear-gradient(140deg,#3a3a72,#7a6bb0);}
+  .a4{background:linear-gradient(140deg,#b25c3c,#d9a35a);}
+  .a5{background:linear-gradient(140deg,#1f5560,#3f8b9c);}
+  .author h3{font-size:16.5px;margin-bottom:4px;}
+  .author .role{font-size:12px;color:var(--accent);letter-spacing:.05em;margin-bottom:8px;}
+  .author p{font-size:13.2px;color:var(--ink-soft);margin:0 0 12px;line-height:1.68;}
+  .author-figures{display:flex;gap:16px;font-size:12px;color:var(--muted);}
+  .author-figures b{color:var(--ink);font-size:13.5px;}
+  .link-mini{
+    margin-top:12px;display:inline-block;
+    font-size:12.5px;color:var(--teal);font-weight:600;
+    border-bottom:1px solid rgba(47,125,120,.3);
+    background:none;border-top:0;border-left:0;border-right:0;padding:0;
+  }
+  .link-mini:hover{color:var(--accent);border-color:var(--accent);}
+  @media(max-width:820px){.authors{grid-template-columns:minmax(0,1fr);}}
+
+  /* ============ 评论 评分摘要 ============ */
+  .review-wrap{
+    display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);
+    gap:34px;align-items:start;
+  }
+  .score-card{
+    background:var(--ink);color:#efe8dc;
+    border-radius:18px;padding:30px 26px;text-align:center;
+    position:sticky;top:calc(var(--sticky-h) + 20px);
+  }
+  .score-card .big{
+    font-size:56px;font-weight:800;line-height:1;color:var(--accent-soft);
+    letter-spacing:-.02em;
+  }
+  .score-card .big span{font-size:20px;color:#9a9184;font-weight:500;}
+  .stars{font-size:16px;letter-spacing:4px;color:var(--accent-soft);margin:12px 0 6px;}
+  .score-card p{font-size:12.5px;color:#b3aa9d;margin:0;}
+  .score-bars{display:grid;gap:9px;margin-top:22px;text-align:left;}
+  .bar-row{display:grid;grid-template-columns:38px minmax(0,1fr) 34px;align-items:center;gap:10px;font-size:11.5px;color:#b3aa9d;}
+  .bar{height:5px;border-radius:99px;background:rgba(255,255,255,.13);overflow:hidden;}
+  .bar i{display:block;height:100%;background:var(--accent-soft);border-radius:99px;}
+  .reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+  .review{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;display:flex;flex-direction:column;gap:9px;
+    transition:border-color .2s,transform .2s;
+  }
+  .review:hover{border-color:var(--accent-soft);transform:translateY(-2px);}
+  .review-top{display:flex;align-items:center;gap:10px;}
+  .rv-avatar{
+    width:32px;height:32px;border-radius:50%;flex:0 0 auto;
+    display:grid;place-items:center;font-size:12.5px;font-weight:700;color:#fff;
+  }
+  .review-top b{font-size:13.5px;}
+  .review-top small{display:block;font-size:11px;color:var(--muted);}
+  .rv-stars{margin-left:auto;font-size:11.5px;color:var(--accent-soft);letter-spacing:1px;white-space:nowrap;}
+  .review p{font-size:13.2px;color:var(--ink-soft);margin:0;line-height:1.7;}
+  @media(max-width:940px){
+    .review-wrap{grid-template-columns:minmax(0,1fr);}
+    .score-card{position:static;}
+  }
+  @media(max-width:640px){.reviews{grid-template-columns:minmax(0,1fr);}}
+
+  /* ============ 数据榜单 ============ */
+  .rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .rank{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;
+  }
+  .rank h3{
+    font-size:16px;display:flex;align-items:center;gap:9px;
+    padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px;
+  }
+  .rank h3 .rk-dot{
+    width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto;
+  }
+  .rank ul{display:grid;gap:12px;}
+  .rank li{
+    display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;
+    align-items:center;font-size:13.2px;
+  }
+  .rank li i{
+    font-style:normal;font-size:12px;font-weight:800;color:#c4b9a8;
+  }
+  .rank li:nth-child(1) i,.rank li:nth-child(2) i,.rank li:nth-child(3) i{color:var(--accent);}
+  .rank li span{color:var(--ink-soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .rank li em{font-style:normal;font-size:11.5px;color:var(--muted);}
+  @media(max-width:900px){.rank-grid{grid-template-columns:minmax(0,1fr);}}
+
+  /* ============ 企业动态 + 合作 ============ */
+  .news-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:34px;align-items:start;}
+  .news-list{display:grid;gap:0;}
+  .news-item{
+    display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;
+    padding:20px 0;border-bottom:1px dashed var(--line);align-items:start;
+  }
+  .news-item:first-child{padding-top:0;}
+  .news-date{
+    font-size:12px;color:var(--muted);letter-spacing:.05em;
+    border-left:2px solid var(--accent-soft);padding-left:10px;line-height:1.5;
+  }
+  .news-date b{display:block;font-size:17px;color:var(--ink);}
+  .news-item h4{font-size:15.5px;margin-bottom:5px;}
+  .news-item p{font-size:13.2px;color:var(--muted);margin:0;line-height:1.68;}
+  .partners{
+    background:var(--paper-warm);border:1px solid var(--line);
+    border-radius:16px;padding:26px;
+  }
+  .partners h3{font-size:16px;margin-bottom:16px;}
+  .partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .partner{
+    background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:13px 10px;text-align:center;
+    font-size:12.5px;color:var(--ink-soft);font-weight:600;
+    letter-spacing:.02em;transition:.2s;
+  }
+  .partner:hover{border-color:var(--accent-soft);color:var(--accent);}
+  @media(max-width:900px){.news-grid{grid-template-columns:minmax(0,1fr);}}
+
+  /* ============ FAQ ============ */
+  .faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;}
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:0 20px;transition:border-color .2s;
+  }
+  details.faq[open]{border-color:var(--accent-soft);}
+  details.faq summary{
+    list-style:none;cursor:pointer;padding:16px 0;
+    font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:12px;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{
+    content:"+";margin-left:auto;font-size:19px;color:var(--accent);
+    font-weight:400;transition:transform .2s;
+  }
+  details.faq[open] summary::after{transform:rotate(45deg);}
+  details.faq p{font-size:13.3px;color:var(--ink-soft);margin:0 0 18px;line-height:1.75;}
+  @media(max-width:820px){.faq-grid{grid-template-columns:minmax(0,1fr);}}
+
+  /* ============ 投稿 CTA ============ */
+  .cta-band{
+    background:linear-gradient(120deg,#1b1b2f 0%,#2a2a48 55%,#3a3557 100%);
+    border-radius:20px;padding:44px 42px;color:#efe8dc;
+    display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);
+    gap:30px;align-items:center;
+  }
+  .cta-band h2{font-size:clamp(22px,2.8vw,30px);margin-bottom:12px;}
+  .cta-band p{font-size:14.5px;color:#c3bbae;margin:0;}
+  .cta-band .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;}
+  @media(max-width:820px){
+    .cta-band{grid-template-columns:minmax(0,1fr);padding:34px 26px;}
+    .cta-band .actions{justify-content:flex-start;}
+  }
+
+  /* ============ 页脚 ============ */
+  footer.site-foot{
+    background:var(--ink);color:#c8c0b4;
+    padding:58px 0 0;margin-top:0;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));
+    gap:34px;padding-bottom:44px;
+  }
+  .foot-brand .brand-name{color:#f5efe6;}
+  .foot-brand p{font-size:13px;color:#9b9387;margin:16px 0 0;max-width:300px;line-height:1.8;}
+  .foot-col h4{
+    font-size:12px;letter-spacing:.18em;color:#8b8377;
+    text-transform:uppercase;margin-bottom:14px;font-weight:600;
+  }
+  .foot-col ul{display:grid;gap:9px;font-size:13px;}
+  .foot-col a{color:#c8c0b4;transition:color .2s;}
+  .foot-col a:hover{color:var(--accent-soft);}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.10);
+    padding:20px 0 26px;
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+    font-size:12px;color:#8b8377;
+  }
+  .foot-bottom .sep{margin:0 8px;opacity:.5;}
+  @media(max-width:820px){
+    .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-brand{grid-column:1/-1;}
+  }
+
+  /* ============ 浮层 / Toast ============ */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--ink);color:#f5efe6;font-size:13.5px;
+    padding:12px 22px;border-radius:99px;
+    box-shadow:0 14px 34px rgba(27,27,47,.32);
+    opacity:0;pointer-events:none;transition:.28s;z-index:200;
+    max-width:calc(100% - 40px);text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,19,34,.55);
+    backdrop-filter:blur(3px);z-index:150;
+    display:none;align-items:center;justify-content:center;padding:24px;
+  }
+  .modal-mask.open{display:flex;}
+  .modal{
+    background:var(--paper);border-radius:18px;
+    width:min(520px,100%);max-height:86vh;overflow:auto;
+    padding:30px 28px;box-shadow:0 30px 70px rgba(0,0,0,.4);
+    position:relative;
+  }
+  .modal h3{font-size:20px;margin-bottom:6px;padding-right:36px;}
+  .modal .sub{font-size:13px;color:var(--muted);margin-bottom:20px;}
+  .modal-close{
+    position:absolute;top:16px;right:16px;
+    border:1px solid var(--line);background:#fff;
+    width:32px;height:32px;border-radius:50%;
+    display:grid;place-items:center;font-size:15px;color:var(--ink-soft);
+  }
+  .modal-close:hover{border-color:var(--accent);color:var(--accent);}
+  .modal form{display:grid;gap:12px;}
+  .modal label{font-size:12.5px;font-weight:600;color:var(--ink-soft);letter-spacing:.03em;}
+  .modal input,.modal textarea,.modal select{
+    width:100%;border:1px solid var(--line);border-radius:10px;
+    padding:11px 14px;font-size:13.5px;font-family:inherit;
+    background:#fff;color:var(--ink);outline:none;transition:border-color .2s;
+  }
+  .modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--accent);}
+  .modal textarea{resize:vertical;min-height:92px;}
+  .modal .row{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));}
+  @media(max-width:520px){.modal .row{grid-template-columns:minmax(0,1fr);}}
+
+  .to-top{
+    position:fixed;right:22px;bottom:24px;
+    width:46px;height:46px;border-radius:50%;
+    background:var(--ink);color:var(--accent-soft);
+    border:0;display:grid;place-items:center;font-size:17px;
+    box-shadow:0 10px 24px rgba(27,27,47,.28);
+    opacity:0;pointer-events:none;transform:translateY(12px);
+    transition:.28s;z-index:90;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .to-top:hover{background:var(--accent);color:#fff;}
+
+  .search-msg{
+    display:none;font-size:13px;color:var(--teal);
+    background:rgba(47,125,120,.09);border:1px dashed rgba(47,125,120,.4);
+    border-radius:10px;padding:10px 16px;margin-top:16px;
+  }
+  .search-msg.show{display:block;}
+
+  ::selection{background:rgba(244,184,96,.45);color:var(--ink);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===================== S1 公告条 + 页头（吸顶） ===================== -->
+<div class="sticky-shell" id="top">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <span class="notice-text">《子与毋欲·冬叙》纪录片第三集上线，<b>新增「未寄出的信」影像手记 12 篇</b>，社区投稿通道本周开放。</span>
+      <a class="notice-link" href="#topics">查看专题 →</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="子与毋欲官方网站首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">子与毋欲</span>
+          <span class="brand-sub">ZIYU WUYU VIDEO</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#story">品牌故事</a>
+        <a href="#deep">关键词解析</a>
+        <a href="#videos">精品内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#faq">帮助</a>
+      </nav>
+
+      <div class="head-tools">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <input type="search" id="searchInput" placeholder="搜索影像 · 作者 · 专题" aria-label="站内搜索">
+          <button type="submit" aria-label="搜索">⌕</button>
+        </form>
+        <button class="btn-ghost" type="button" data-open="submit">投稿入口</button>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+</div>
+<div class="search-msg wrap" id="searchMsg" role="status"></div>
+
+<!-- ===================== S2 品牌首屏 6:4 ===================== -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">原创影像品牌 · 官方网站</span>
+      <h1 id="heroTitle">子与毋欲<br><span class="hl">真实故事</span>的影像社区</h1>
+      <p class="hero-lead">以镜头记录那些难以启齿的心事，让每一段沉默都有回声。</p>
+      <p class="hero-desc">作为国内深耕情感纪实领域的原创视频品牌，<strong>子与毋欲</strong>致力于为创作者与企业搭建高品质内容生态。我们相信，真实本身就是力量——通过持续运营的社区、专业的高清影像与官方发布的精品内容，把普通人的故事，交给值得信赖的平台保管。</p>
+
+      <div class="hero-actions">
+        <a class="btn-main" href="#videos">观看精品内容 →</a>
+        <button class="btn-line" type="button" data-open="submit">成为创作者</button>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num"><span class="count" data-target="1860">0</span><em>+</em></div>
+          <div class="stat-label">原创影像作品</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="count" data-target="142">0</span><em>万</em></div>
+          <div class="stat-label">社区月播放</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="count" data-target="98">0</span><em>%</em></div>
+          <div class="stat-label">用户口碑好评</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <svg viewBox="0 0 640 760" role="img" aria-label="子与毋欲品牌首屏主视觉：暗色房间中一扇亮着灯光的门，桌上有一封未寄出的信">
+          <defs>
+            <linearGradient id="hv1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#22213a"/><stop offset="1" stop-color="#3b3557"/>
+            </linearGradient>
+            <linearGradient id="hv2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f4b860"/><stop offset="1" stop-color="#e05a47"/>
+            </linearGradient>
+            <radialGradient id="hv3" cx="50%" cy="40%" r="60%">
+              <stop offset="0" stop-color="#f4b860" stop-opacity=".55"/><stop offset="1" stop-color="#f4b860" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="640" height="760" fill="url(#hv1)"/>
+          <circle cx="330" cy="250" r="240" fill="url(#hv3)"/>
+          <rect x="248" y="150" width="180" height="330" rx="6" fill="#12111f" opacity=".8"/>
+          <rect x="262" y="166" width="152" height="298" rx="3" fill="url(#hv2)" opacity=".92"/>
+          <rect x="262" y="166" width="152" height="298" rx="3" fill="#faf1e0" opacity=".12"/>
+          <line x1="392" y1="300" x2="392" y2="320" stroke="#1b1b2f" stroke-width="7" stroke-linecap="round"/>
+          <path d="M0 560 L640 520 L640 760 L0 760 Z" fill="#191828"/>
+          <rect x="120" y="596" width="330" height="22" rx="4" fill="#26243e"/>
+          <rect x="140" y="618" width="16" height="96" fill="#26243e"/>
+          <rect x="410" y="618" width="16" height="96" fill="#26243e"/>
+          <g transform="rotate(-7 300 578)">
+            <rect x="214" y="548" width="188" height="58" rx="4" fill="#f3ece2"/>
+            <rect x="214" y="548" width="188" height="58" rx="4" fill="none" stroke="#d8cdbc"/>
+            <path d="M214 548 L308 590 L402 548" fill="none" stroke="#cfc3b0" stroke-width="2"/>
+            <circle cx="308" cy="582" r="9" fill="#e05a47"/>
+          </g>
+          <circle cx="520" cy="150" r="4" fill="#f4b860" opacity=".9"/>
+          <circle cx="110" cy="300" r="3" fill="#f4b860" opacity=".6"/>
+          <circle cx="560" cy="360" r="2.5" fill="#f3ece2" opacity=".5"/>
+          <text x="44" y="700" font-family="sans-serif" font-size="15" fill="#8b8377" letter-spacing="4">ZIYU · WUYU</text>
+        </svg>
+      </div>
+      <div class="hero-badge">
+        <b>冬叙 · 第三集</b>
+        <span>未寄出的信 · 12 篇影像手记</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== S3 焦点内容 ===================== -->
+<section class="sec" id="videos" aria-labelledby="videosTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">精品内容 · 官方发布</span>
+      <h2 id="videosTitle">本周焦点：把说不出口的，讲给镜头听</h2>
+      <p>子与毋欲官方网站每周精选原创影像，覆盖情感故事、人物访谈与城市探索。所有内容均为正版高清首发，创作者可在社区同步参与讨论。</p>
+    </div>
+
+    <div class="focus-grid">
+      <article class="card-big">
+        <div class="thumb">
+          <svg viewBox="0 0 800 450" role="img" aria-label="焦点视频封面：《给妈妈的一封没寄出的信》，昏黄台灯下的信纸与钢笔">
+            <defs>
+              <linearGradient id="fv1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2a2130"/><stop offset="1" stop-color="#4a3b3a"/>
+              </linearGradient>
+              <radialGradient id="fv2" cx="72%" cy="26%" r="52%">
+                <stop offset="0" stop-color="#f4b860" stop-opacity=".75"/><stop offset="1" stop-color="#f4b860" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="800" height="450" fill="url(#fv1)"/>
+            <rect width="800" height="450" fill="url(#fv2)"/>
+            <path d="M0 330 Q200 300 400 340 T800 320 L800 450 L0 450 Z" fill="#1b1626" opacity=".85"/>
+            <g transform="rotate(-5 400 300)">
+              <rect x="230" y="200" width="340" height="210" rx="5" fill="#f3ece2"/>
+              <line x1="268" y1="248" x2="530" y2="248" stroke="#d5c8b3" stroke-width="6" stroke-linecap="round"/>
+              <line x1="268" y1="282" x2="500" y2="282" stroke="#d5c8b3" stroke-width="6" stroke-linecap="round"/>
+              <line x1="268" y1="316" x2="470" y2="316" stroke="#d5c8b3" stroke-width="6" stroke-linecap="round"/>
+              <line x1="268" y1="350" x2="400" y2="350" stroke="#e0d5c2" stroke-width="6" stroke-linecap="round"/>
+            </g>
+            <g transform="rotate(24 590 360)">
+              <rect x="560" y="250" width="15" height="150" rx="7" fill="#e05a47"/>
+              <path d="M560 400 L567 430 L575 400 Z" fill="#b8432f"/>
+            </g>
+            <circle cx="160" cy="90" r="3" fill="#f3ece2" opacity=".6"/>
+            <circle cx="680" cy="410" r="4" fill="#f4b860" opacity=".7"/>
+          </svg>
+          <span class="thumb-tag">焦点 · 纪录片</span>
+          <span class="play-dot" aria-hidden="true">▶</span>
+        </div>
+        <div class="card-big-body">
+          <h3>给妈妈的一封没寄出的信</h3>
+          <p>导演用三个月跟踪拍摄一位在外地工作的女儿，记录她写给母亲却始终没寄出的十二封信。镜头克制，声音很轻，但每一帧都在说：我们不是不爱，只是不会说。</p>
+          <div class="tag-row">
+            <span class="tag">情感故事</span>
+            <span class="tag">家庭</span>
+            <span class="tag">纪录短片</span>
+          </div>
+          <div class="meta-line">
+            <span class="author">作者 · 沈叙白</span>
+            <span>02:41 播放 · 18.6万</span>
+            <span>点赞 · 2.4万</span>
+          </div>
+          <div class="act-row" style="margin-top:16px;">
+            <button class="act like" type="button" data-like="1"><span class="ic">♡</span><span class="n">2.4万</span></button>
+            <button class="act heart" type="button" data-fav="1"><span class="ic">☆</span>收藏</button>
+            <button class="act" type="button" data-copy="1">复制链接</button>
+            <button class="act" type="button" data-open="comment">评论</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="side-list">
+        <article class="list-item">
+          <h4>我在成都的旧书店里，听见了三代人的沉默</h4>
+          <p>城市探索 × 在地文化。店主老周守着书店三十年，他说书是死的，人话是活的。</p>
+          <div class="list-meta">
+            <span>城市探索</span><span>08:12</span><span>9.7万播放</span><span>周衍</span>
+          </div>
+        </article>
+        <article class="list-item">
+          <h4>人物访谈：一个不想被定义的女性导演</h4>
+          <p>深度对谈 42 分钟，聊创作、聊被误解、聊为什么坚持用真实的人演真实的事。</p>
+          <div class="list-meta">
+            <span>人物访谈</span><span>42:05</span><span>15.2万播放</span><span>林知遥</span>
+          </div>
+        </article>
+        <article class="list-item">
+          <h4>教程干货：用一支手机拍出电影感独白</h4>
+          <p>从布光到收音，六步拆解低预算情感短片的拍摄方法，附完整参数表。</p>
+          <div class="list-meta">
+            <span>教程干货</span><span>14:30</span><span>12.8万播放</span><span>顾南舟</span>
+          </div>
+        </article>
+        <article class="list-item">
+          <h4>治愈影像：凌晨四点的便利店，有人在吃一碗面</h4>
+          <p>没有旁白的观察式记录。夜班店员、加班的人、刚下班的护士，都被镜头温柔收留。</p>
+          <div class="list-meta">
+            <span>治愈影像</span><span>06:48</span><span>21.3万播放</span><span>沈叙白</span>
+          </div>
+        </article>
+        <article class="list-item">
+          <h4>深度测评：三款千元收音设备，谁更适合纪实</h4>
+          <p>真实街头环境对比测试，噪音抑制、人声还原与续航表现逐项打分，结论清晰。</p>
+          <div class="list-meta">
+            <span>深度测评</span><span>11:26</span><span>6.4万播放</span><span>程野</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 关键词解析 800字+ ===================== -->
+<section class="sec sec-alt" id="deep" aria-labelledby="deepTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">品牌深度解析</span>
+      <h2 id="deepTitle">「子与毋欲」：一个视频品牌的关键词解读</h2>
+      <p>为什么一个影像社区要用四个古意字命名？从品牌故事到内容生态，我们从四个维度拆解「子与毋欲」在情感纪实垂直领域的定位与实践。</p>
+    </div>
+
+    <div class="deep-grid">
+      <aside class="deep-aside">
+        <h3>解析维度</h3>
+        <p>阅读本文约需 6 分钟，适合想了解品牌理念与内容标准的创作者与合作伙伴。</p>
+        <ul>
+          <li><b>01</b><span>字义：子、与、毋、欲四个字的古典来源</span></li>
+          <li><b>02</b><span>定位：为什么选择情感纪实这一垂直领域</span></li>
+          <li><b>03</b><span>标准：原创、正版、高清的内容生产机制</span></li>
+          <li><b>04</b><span>生态：社区、创作者与真实故事的长期陪伴</span></li>
+        </ul>
+      </aside>
+
+      <div class="deep-body">
+        <h3>一、字义溯源：从四个古字到一个品牌名</h3>
+        <p>「子」在古汉语中常指有德之人，亦可解作对自己的一种谦称；「与」是给予、相伴，也有参与其中的意思；「毋」意为不要、不必；「欲」则是欲望、想望。四字连读，子与毋欲并不是一句训诫，而是一种姿态：<strong>一个人，与他所不愿轻易说出的那些想望。</strong></p>
+        <p>品牌创立于 2019 年，最初只是三位影像工作者在出租屋里做的一个小型放映会。当时他们把朋友拍的十部短片投在墙上，观众坐在地板上，看完之后没有人急着走。那一晚之后，团队意识到，真正稀缺的不是内容数量，而是一个让人愿意留下来的空间。于是「子与毋欲」这个名字被正式确定下来，并注册为原创影像品牌。作为官方网站的开端，第一版页面只放了三件事：我们是谁、我们拍什么、我们相信什么。</p>
+        <p>此后七年，品牌逐步建立起稳定的内容体系：每周三发布一支原创纪录短片，每月一期人物访谈，每季度一次主题企划。这些内容始终围绕一个核心判断——<strong>克制比煽情更有力量，真实比技巧更能留下人。</strong>正是这种判断，让「子与毋欲」在情感纪实这一垂直领域慢慢积累了口碑，也吸引了越来越多愿意长期合作的创作者。</p>
+
+        <h3>二、定位逻辑：为什么深耕情感纪实</h3>
+        <p>在视频内容高度饱和的环境里，选择情感纪实并不是一条轻松的路。它没有强刺激的视觉奇观，也没有可以快速复制的模板。但它有一个优势：<strong>它讨论的是每个人都会遇到、却很少被认真讨论的事。</strong>父母与子女之间的沉默、朋友渐行渐远的默契、成年人对自我期待的失焦，这些题材天然具备共鸣基础。</p>
+        <p>品牌将内容划分为三条主线。第一条是「日常记录」，镜头进入普通人的厨房、阳台、通勤路口，不设置戏剧冲突，只观察生活本身；第二条是「人物访谈」，每期四十分钟以上，不做剪辑式猎奇，保留受访者的停顿与迟疑；第三条是「城市探索」，以一座城市为样本，寻找当地的人情与记忆。三条线互相支撑，构成一个自我更新的内容生态。</p>
+        <p>为了保证品质，品牌建立了三审机制：选题会评估真实性，拍摄前确认受访者的知情与授权，成片后由导演、剪辑与内容负责人共同审看。所有作品均标注原创与正版信息，提供高清版本，并对二次传播给出明确规范。这套机制听起来繁琐，但正是它让「值得信赖」四个字有了具体落点。</p>
+
+        <div class="deep-quote">
+          <b>品牌理念摘录：</b>我们不想替任何人总结人生，只想把镜头放低一点、放慢一点，让那些原本会被剪掉的部分，也有被看见的机会。这是我们对「真实」的理解，也是我们持续运营社区的理由。
+        </div>
+
+        <h3>三、内容标准：原创、正版、高清与社区共建</h3>
+        <p>在子与毋欲官方网站上，每一支视频都有一条完整的生产记录：拍摄地、参与者、创作动机、素材时长、后期处理方式。我们不隐藏过程，因为过程本身就是内容的一部分。对于投稿作品，平台会提供标准化的发布指南，包括画幅、色调、字幕规范与音乐版权说明。创作者完成上传后，编辑团队会在三个工作日内给出反馈，必要时安排一对一辅导。</p>
+        <p>社区层面，平台设置了话题标签与共创机制。比如「未寄出的信」专题，鼓励用户提交文字与影像片段，由编辑团队筛选后集中呈现；再比如「城市一分钟」，邀请用户用一分钟记录自己所在城市的清晨。这些活动不设高门槛，也不以流量为唯一标准，更看重表达的诚实程度。品牌认为，一个社区真正的活力，来自大量普通人的持续参与，而不是少数爆款内容的短暂热度。</p>
+        <p>与此同时，品牌积极承担社会责任，与多所高校的影视社团建立合作，每年开放实习与创作扶持名额，帮助年轻创作者完成第一部真正意义上的作品。这些举措并不直接带来收益，但它们构成品牌长期影响力的基础，也让「用户至上」「匠心」「陪伴」这些词不只是口号。</p>
+
+        <h3>四、长期主义：让品牌成为可依靠的坐标</h3>
+        <p>七年下来，子与毋欲积累了一千八百余支原创影像作品，形成了一个以真实故事为核心的影像档案库。它不追求每一支都成为爆款，但追求每一支都经得起回看。品牌内部有一句常被提起的话：「三年前的作品，今天看还成立吗？」这个标准看似严苛，实则温柔——它要求创作者对拍摄对象保持尊重，也对时间保持敬畏。</p>
+        <p>面向未来，品牌计划开放影像档案的公共检索，让研究者、学生与普通观众都能按主题查找内容；同时继续深化创作者扶持，把更多资源投向那些不擅长自我营销、但认真做内容的人。我们相信，一个视频品牌的价值，最终不体现在播放数据上，而体现在它是否让某些人感到被理解、被陪伴。这也是「子与毋欲」四个字，在今天的真正含义。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 品牌故事时间线 ===================== -->
+<section class="sec" id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">品牌故事</span>
+      <h2 id="storyTitle">从一场地板放映会，到一个原创影像社区</h2>
+      <p>子与毋欲的官方成长轨迹。每一个节点，都是一次对「如何真实地记录」的重新回答。</p>
+    </div>
+    <div class="news-grid">
+      <div class="news-list">
+        <div class="news-item">
+          <div class="news-date"><b>2019</b>03·16</div>
+          <div>
+            <h4>出租屋里的第一场放映会</h4>
+            <p>三位创始人用一台投影仪播放了十部朋友短片，观众四十一人。品牌名称与最初的内容标准在这一晚确立。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>2021</b>07·08</div>
+          <div>
+            <h4>官方网站正式上线，开放创作者投稿</h4>
+            <p>首批三十位创作者入驻，建立三审机制与内容发布规范，同年推出「城市一分钟」社区共创计划。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>2023</b>11·02</div>
+          <div>
+            <h4>「未寄出的信」系列启动，累计播放破亿</h4>
+            <p>以书信为线索的情感纪实企划，走访十二座城市，采访两百余位普通人，成为品牌最具代表性的内容工程。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><b>2026</b>09·21</div>
+          <div>
+            <h4>影像档案库开放内测，扶持计划扩容</h4>
+            <p>品牌将历年作品结构化归档，并向高校社团开放检索；创作者扶持名额由每年二十位增至五十位。</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="partners">
+        <h3>合作与支持</h3>
+        <p style="font-size:13px;color:var(--muted);margin:0 0 16px;">我们与关注人文影像的机构、平台与品牌保持长期合作，共同推动真实内容的传播。</p>
+        <div class="partner-grid">
+          <div class="partner">城市影像馆</div>
+          <div class="partner">拾光放映计划</div>
+          <div class="partner">南方纪录联盟</div>
+          <div class="partner">青年影视社团</div>
+          <div class="partner">声场音频实验室</div>
+          <div class="partner">街角书店联合体</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 专题企划 ===================== -->
+<section class="sec sec-alt" id="topics" aria-labelledby="topicsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">专题 · 企划</span>
+      <h2 id="topicsTitle">三个正在进行的影像企划</h2>
+      <p>子与毋欲的品牌专题始终围绕具体的人与具体的地点展开。以下企划均开放社区参与，欢迎投稿与报名。</p>
+    </div>
+    <div class="topics">
+      <article class="topic">
+        <div class="topic-flag">进行中 · 第 3 季</div>
+        <h3>未寄出的信</h3>
+        <p>收集那些写好却未寄出的信，由当事人亲自朗读，配合生活场景拍摄。</p>
+        <ol>
+          <li>《写给十年后的自己》—— 一位刚离职的中学老师</li>
+          <li>《给父亲的第一封信》—— 和解之前的沉默</li>
+          <li>《寄不出的道歉》—— 一间小餐馆的旧账单</li>
+        </ol>
+        <div class="topic-status"><span>已更新至 12 集</span><b>开放投稿</b></div>
+      </article>
+      <article class="topic">
+        <div class="topic-flag">进行中 · 长期</div>
+        <h3>城市一分钟</h3>
+        <p>用一分钟记录你所在城市的一个清晨，鼓励普通用户用手机完成，无需专业设备。</p>
+        <ol>
+          <li>《六点半的菜市场》—— 摊主与第一批顾客</li>
+          <li>《地铁首班车上的座位》—— 城市还没有完全醒来</li>
+          <li>《巷口的早餐铺》—— 一笼包子的三分钟</li>
+        </ol>
+        <div class="topic-status"><span>累计 860 条投稿</span><b>每月评选</b></div>
+      </article>
+      <article class="topic">
+        <div class="topic-flag">筹备中 · 2027</div>
+        <h3>沉默的大多数</h3>
+        <p>聚焦不擅长表达的人群：夜班工作者、独居老人、异地求学的人，用观察代替访谈。</p>
+        <ol>
+          <li>《凌晨四点的便利店》—— 夜班店员的一天</li>
+          <li>《一个人的年夜饭》—— 独居者的节日</li>
+          <li>《教室最后一排》—— 安静学生的自述</li>
+        </ol>
+        <div class="topic-status"><span>前期调研中</span><b>接受报名</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 创作者矩阵 双列简介 ===================== -->
+<section class="sec" id="authors" aria-labelledby="authorsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">创作者矩阵</span>
+      <h2 id="authorsTitle">长期驻地创作者 · 品牌内容生态的中坚</h2>
+      <p>他们来自纪录片、新闻摄影、声音设计与剪辑等不同背景，共同构成了子与毋欲的原创内容生态。</p>
+    </div>
+
+    <div class="authors">
+      <article class="author">
+        <div class="avatar a1" aria-hidden="true">沈</div>
+        <div>
+          <h3>沈叙白</h3>
+          <div class="role">纪录片导演 · 情感故事</div>
+          <p>从事纪实影像十一年，擅长用克制的镜头处理家庭与代际题材。相信沉默里也有完整的叙事，作品以长镜头与自然声见长，曾参与多个城市影像档案项目。</p>
+          <div class="author-figures"><span>作品 <b>86</b></span><span>粉丝 <b>24.6万</b></span></div>
+          <button class="link-mini" type="button" data-open="author" data-name="沈叙白" data-field="纪录片导演 · 情感故事">查看作者档案 →</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar a2" aria-hidden="true">林</div>
+        <div>
+          <h3>林知遥</h3>
+          <div class="role">人物访谈 · 文化观察</div>
+          <p>前媒体记者，转做影像访谈七年。她的采访以耐心著称，常常把四十分钟留给受访者的停顿。关注的议题包括女性创作、代际沟通与城市里的陌生人关系。</p>
+          <div class="author-figures"><span>作品 <b>64</b></span><span>粉丝 <b>18.2万</b></span></div>
+          <button class="link-mini" type="button" data-open="author" data-name="林知遥" data-field="人物访谈 · 文化观察">查看作者档案 →</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar a3" aria-hidden="true">顾</div>
+        <div>
+          <h3>顾南舟</h3>
+          <div class="role">摄影指导 · 教程干货</div>
+          <p>专注低预算影像技术教学，主张设备不是门槛。他的教程常以真实拍摄现场为案例，拆解布光、收音与调色流程，被许多独立创作者视为入门参考。</p>
+          <div class="author-figures"><span>作品 <b>112</b></span><span>粉丝 <b>31.5万</b></span></div>
+          <button class="link-mini" type="button" data-open="author" data-name="顾南舟" data-field="摄影指导 · 教程干货">查看作者档案 →</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar a4" aria-hidden="true">周</div>
+        <div>
+          <h3>周衍</h3>
+          <div class="role">城市探索 · 在地文化</div>
+          <p>长期行走于城市的老街与旧书店之间，记录正在消失的日常场所。他的作品带有鲜明的在地气质，常用环境声与手写旁白构建叙事节奏。</p>
+          <div class="author-figures"><span>作品 <b>53</b></span><span>粉丝 <b>14.8万</b></span></div>
+          <button class="link-mini" type="button" data-open="author" data-name="周衍" data-field="城市探索 · 在地文化">查看作者档案 →</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar a5" aria-hidden="true">程</div>
+        <div>
+          <h3>程野</h3>
+          <div class="role">声音设计 · 深度测评</div>
+          <p>录音师出身，负责品牌多部纪录片的现场收音与后期声音设计。他坚持声音是影像的一半，在测评内容中也以严谨的对照测试和清晰结论受到社区认可。</p>
+          <div class="author-figures"><span>作品 <b>47</b></span><span>粉丝 <b>9.6万</b></span></div>
+          <button class="link-mini" type="button" data-open="author" data-name="程野" data-field="声音设计 · 深度测评">查看作者档案 →</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar a2" aria-hidden="true">苏</div>
+        <div>
+          <h3>苏未晚</h3>
+          <div class="role">剪辑 · 治愈影像</div>
+          <p>以观察式剪辑见长，善于在大量素材中保留那些看似无用却最有温度的片段。她参与制作的「凌晨」系列获得社区年度口碑推荐，作品节奏舒缓、情绪内敛。</p>
+          <div class="author-figures"><span>作品 <b>39</b></span><span>粉丝 <b>11.3万</b></span></div>
+          <button class="link-mini" type="button" data-open="author" data-name="苏未晚" data-field="剪辑 · 治愈影像">查看作者档案 →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 数据榜单 ===================== -->
+<section class="sec sec-dark" aria-labelledby="rankTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">数据榜单 · 每周更新</span>
+      <h2 id="rankTitle">社区热度、新人与口碑三榜</h2>
+      <p>榜单综合播放完成率、互动质量与用户评价生成，旨在鼓励认真做内容的人，而非单纯追逐流量。</p>
+    </div>
+    <div class="rank-grid">
+      <div class="rank" style="background:#242338;border-color:#38364f;">
+        <h3 style="color:#efe8dc;border-color:#38364f;"><span class="rk-dot"></span>社区热度榜</h3>
+        <ul>
+          <li style="color:#b3aa9d;"><i>01</i><span>凌晨四点的便利店</span><em>21.3万</em></li>
+          <li style="color:#b3aa9d;"><i>02</i><span>给妈妈的一封没寄出的信</span><em>18.6万</em></li>
+          <li style="color:#b3aa9d;"><i>03</i><span>一个不想被定义的女性导演</span><em>15.2万</em></li>
+          <li style="color:#b3aa9d;"><i>04</i><span>用手机拍出电影感独白</span><em>12.8万</em></li>
+          <li style="color:#b3aa9d;"><i>05</i><span>成都旧书店里的三代人</span><em>9.7万</em></li>
+        </ul>
+      </div>
+      <div class="rank" style="background:#242338;border-color:#38364f;">
+        <h3 style="color:#efe8dc;border-color:#38364f;"><span class="rk-dot" style="background:#5fb8a8;"></span>新人榜</h3>
+        <ul>
+          <li style="color:#b3aa9d;"><i>01</i><span>阿禾 · 乡村日常记录</span><em>新作 6</em></li>
+          <li style="color:#b3aa9d;"><i>02</i><span>小满 · 手作与木工</span><em>新作 5</em></li>
+          <li style="color:#b3aa9d;"><i>03</i><span>夜航 · 城市夜景观察</span><em>新作 4</em></li>
+          <li style="color:#b3aa9d;"><i>04</i><span>白岸 · 声音采集</span><em>新作 4</em></li>
+          <li style="color:#b3aa9d;"><i>05</i><span>柳一月 · 亲子影像</span><em>新作 3</em></li>
+        </ul>
+      </div>
+      <div class="rank" style="background:#242338;border-color:#38364f;">
+        <h3 style="color:#efe8dc;border-color:#38364f;"><span class="rk-dot" style="background:#f4b860;"></span>口碑榜</h3>
+        <ul>
+          <li style="color:#b3aa9d;"><i>01</i><span>写给十年后的自己</span><em>9.8 分</em></li>
+          <li style="color:#b3aa9d;"><i>02</i><span>一个人的年夜饭</span><em>9.7 分</em></li>
+          <li style="color:#b3aa9d;"><i>03</i><span>地铁首班车上的座位</span><em>9.5 分</em></li>
+          <li style="color:#b3aa9d;"><i>04</i><span>街角书店的最后一天</span><em>9.4 分</em></li>
+          <li style="color:#b3aa9d;"><i>05</i><span>巷口早餐铺的三分钟</span><em>9.2 分</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 用户评价 评分摘要 ===================== -->
+<section class="sec" id="reviews" aria-labelledby="reviewsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">社区口碑</span>
+      <h2 id="reviewsTitle">来自创作者与观众的真实评价</h2>
+      <p>子与毋欲始终把用户口碑视为最重要的资产。以下评价来自官方网站注册用户，经授权后公开展示。</p>
+    </div>
+
+    <div class="review-wrap">
+      <div class="score-card">
+        <div class="big">4.9<span>/5</span></div>
+        <div class="stars" aria-label="综合评分 4.9 分">★★★★★</div>
+        <p>基于 2,486 条社区评价</p>
+        <div class="score-bars">
+          <div class="bar-row"><span>内容</span><div class="bar"><i style="width:96%"></i></div><span>4.9</span></div>
+          <div class="bar-row"><span>画质</span><div class="bar"><i style="width:94%"></i></div><span>4.8</span></div>
+          <div class="bar-row"><span>社区</span><div class="bar"><i style="width:92%"></i></div><span>4.7</span></div>
+          <div class="bar-row"><span>陪伴感</span><div class="bar"><i style="width:98%"></i></div><span>5.0</span></div>
+        </div>
+      </div>
+
+      <div class="reviews">
+        <article class="review">
+          <div class="review-top">
+            <span class="rv-avatar" style="background:#e05a47;">陈</span>
+            <div><b>陈屿</b><small>观众 · 注册两年</small></div>
+            <span class="rv-stars">★★★★★</span>
+          </div>
+          <p>看《给妈妈的一封没寄出的信》的时候，我暂停了三次。不是因为它煽情，恰恰是因为它太克制了。这个平台的内容有种少见的耐心。</p>
+        </article>
+        <article class="review">
+          <div class="review-top">
+            <span class="rv-avatar" style="background:#2f7d78;">阿</span>
+            <div><b>阿禾</b><small>创作者 · 入驻一年</small></div>
+            <span class="rv-stars">★★★★★</span>
+          </div>
+          <p>投稿之后第三天就收到了编辑的详细反馈，连字幕字号都指出来了。对一个刚起步的创作者来说，这种认真比流量更珍贵。</p>
+        </article>
+        <article class="review">
+          <div class="review-top">
+            <span class="rv-avatar" style="background:#3a3a72;">李</span>
+            <div><b>李寻</b><small>观众 · 注册半年</small></div>
+            <span class="rv-stars">★★★★☆</span>
+          </div>
+          <p>画质很稳，高清版本下载也不含糊。唯一想提的是我关注的作者更新频率有点低，希望社区能多一些扶持。</p>
+        </article>
+        <article class="review">
+          <div class="review-top">
+            <span class="rv-avatar" style="background:#b25c3c;">周</span>
+            <div><b>周小满</b><small>创作者 · 手作方向</small></div>
+            <span class="rv-stars">★★★★★</span>
+          </div>
+          <p>「城市一分钟」这个企划对我帮助很大。我拍的是我家阳台上的木工台，一分钟里什么都没发生，但收到了几百条留言，很多人在讲自己的父亲。</p>
+        </article>
+        <article class="review">
+          <div class="review-top">
+            <span class="rv-avatar" style="background:#1f5560;">夜</span>
+            <div><b>夜航</b><small>观众 · 注册三年</small></div>
+            <span class="rv-stars">★★★★★</span>
+          </div>
+          <p>我很少在视频网站留言，但这里的评论区不一样。大家会认真地讨论一支片子，而不是只刷一句话。这种社区氛围很难得。</p>
+        </article>
+        <article class="review">
+          <div class="review-top">
+            <span class="rv-avatar" style="background:#7a6bb0;">苏</span>
+            <div><b>苏打水</b><small>观众 · 学生</small></div>
+            <span class="rv-stars">★★★★☆</span>
+          </div>
+          <p>教程干货那块真的很实用，我用手机照着他的方法拍了一支三分钟的短片，播放量虽然一般，但我第一次觉得自己也能拍点什么。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 企业动态 ===================== -->
+<section class="sec sec-alt" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">企业动态 · 官方发布</span>
+      <h2 id="newsTitle">平台更新与品牌资讯</h2>
+      <p>来自子与毋欲官方网站的最新公告，帮助你及时了解内容上线、功能更新与社区活动。</p>
+    </div>
+    <div class="news-list">
+      <div class="news-item">
+        <div class="news-date"><b>11·24</b>2026</div>
+        <div>
+          <h4>《冬叙》纪录片第三集上线，同步开放导演评论音轨</h4>
+          <p>本集聚焦三座北方城市的冬季日常，新增导演与摄影指导的评论音轨，可在高清版本中切换收听。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>11·18</b>2026</div>
+        <div>
+          <h4>创作者扶持计划扩容，年度名额增至五十位</h4>
+          <p>面向高校社团与独立创作者，提供拍摄设备、后期支持与导师辅导，报名通道已在官方网站开放。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>11·09</b>2026</div>
+        <div>
+          <h4>影像档案库开放内测，支持按主题与地点检索</h4>
+          <p>首批开放 2019 至 2023 年的原创作品，用户可按主题、地点、作者三种方式查找内容。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>10·30</b>2026</div>
+        <div>
+          <h4>社区投稿规范更新，新增音乐版权说明</h4>
+          <p>为保护创作者权益，投稿页面新增音乐授权上传入口，平台将协助完成版权确认流程。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 投稿 CTA ===================== -->
+<section class="sec-tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你的故事，交给值得信赖的影像社区</h2>
+        <p>子与毋欲官方网站长期开放投稿。无论是三分钟的生活记录，还是四十分钟的深度访谈，只要真实，我们都愿意认真看完。</p>
+      </div>
+      <div class="actions">
+        <button class="btn-main" type="button" data-open="submit">立即投稿 →</button>
+        <button class="btn-line" type="button" data-copy="2">分享本页</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="sec" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">帮助中心</span>
+      <h2 id="faqTitle">关于子与毋欲的常见问题</h2>
+      <p>如果你在使用官方网站或参与社区时遇到疑问，可以先在这里查找答案；仍未解决，可通过页面底部的联系方式与编辑团队取得联系。</p>
+    </div>
+    <div class="faq-grid">
+      <details class="faq" open>
+        <summary>如何向子与毋欲投稿？</summary>
+        <p>点击页面上的「投稿入口」，填写作品信息并上传视频链接或文件。平台支持高清及以上画质，建议同时提交一份 200 字以内的创作说明。编辑团队会在三个工作日内给出反馈。</p>
+      </details>
+      <details class="faq">
+        <summary>平台对作品时长有要求吗？</summary>
+        <p>没有硬性时长限制。「城市一分钟」企划建议控制在六十秒左右，深度访谈类作品通常在三十分钟以上。我们更关注内容是否完整、表达是否诚实。</p>
+      </details>
+      <details class="faq">
+        <summary>投稿作品的版权归属如何界定？</summary>
+        <p>作品版权始终归创作者所有。平台仅在获得授权的范围内进行展示与传播，并在页面标注原创与正版信息。任何商业合作都会另行签署协议。</p>
+      </details>
+      <details class="faq">
+        <summary>可以下载平台上的视频吗？</summary>
+        <p>官方发布的部分作品提供高清下载，需在作品页面点击下载按钮并同意使用规范。下载内容不得用于商业用途，转载时须注明作者与来源。</p>
+      </details>
+      <details class="faq">
+        <summary>创作者扶持计划如何报名？</summary>
+        <p>每年开放两次集中报名，分别在三月与九月。报名时需提交个人简介、过往作品与一份创作计划。入选者将获得设备支持、导师辅导与联合出品机会。</p>
+      </details>
+      <details class="faq">
+        <summary>社区评论的审核标准是什么？</summary>
+        <p>我们鼓励具体、真诚的讨论，反对人身攻击、剧透骚扰与广告刷屏。评论会在发布后由系统与人工共同审核，违规内容将被折叠或删除。</p>
+      </details>
+      <details class="faq">
+        <summary>是否可以申请线下放映或合作？</summary>
+        <p>欢迎机构、书店、高校社团与我们联系。请在邮件中说明活动性质、时间地点与预期规模，品牌团队会评估内容适配度并回复具体方案。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 页脚 ===================== -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">子与毋欲</span>
+            <span class="brand-sub">ZIYU WUYU VIDEO</span>
+          </span>
+        </a>
+        <p>子与毋欲官方网站 · 原创情感纪实影像品牌。<br>持续运营中，用真实的镜头陪伴每一个愿意表达的人。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#deep">品牌解析</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#top" data-open="submit">投稿入口</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#faq">合作咨询</a></li>
+          <li><a href="#faq">内容授权</a></li>
+          <li><a href="#faq">媒体联络</a></li>
+          <li><a href="#faq">反馈建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 子与毋欲 版权所有<span class="sep">|</span>原创影像 · 正版高清<span class="sep">|</span>持续运营中</span>
+      <span>内容备案号 2026-CF-11027<span class="sep">|</span>品牌官方发布</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== 浮层 ===================== -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="modal-submit" role="dialog" aria-modal="true" aria-labelledby="mSubmitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="mSubmitTitle">投稿入口</h3>
+    <p class="sub">将你的作品信息提交给子与毋欲编辑团队，我们会在三个工作日内回复。</p>
+    <form id="submitForm">
+      <div class="row">
+        <div>
+          <label for="sfName">创作者昵称</label>
+          <input id="sfName" type="text" placeholder="如何称呼你" required>
+        </div>
+        <div>
+          <label for="sfContact">联系方式</label>
+          <input id="sfContact" type="text" placeholder="邮箱或社交账号" required>
+        </div>
+      </div>
+      <div>
+        <label for="sfTitle">作品标题</label>
+        <input id="sfTitle" type="text" placeholder="一句话说清你的片子" required>
+      </div>
+      <div>
+        <label for="sfType">作品类型</label>
+        <select id="sfType">
+          <option>情感故事</option>
+          <option>人物访谈</option>
+          <option>城市探索</option>
+          <option>日常记录</option>
+          <option>教程干货</option>
+        </select>
+      </div>
+      <div>
+        <label for="sfDesc">创作说明</label>
+        <textarea id="sfDesc" placeholder="200 字以内，讲讲你为什么拍它"></textarea>
+      </div>
+      <button class="btn-main" type="submit" style="justify-content:center;">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="modal-comment" role="dialog" aria-modal="true" aria-labelledby="mCommentTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="mCommentTitle">写下你的评论</h3>
+    <p class="sub">具体、真诚的讨论会被更多人看见。评论将在审核后展示。</p>
+    <form id="commentForm">
+      <div>
+        <label for="cfName">你的昵称</label>
+        <input id="cfName" type="text" placeholder="匿名观众" required>
+      </div>
+      <div>
+        <label for="cfText">评论内容</label>
+        <textarea id="cfText" placeholder="说说这支片子让你想起了什么" required></textarea>
+      </div>
+      <button class="btn-main" type="submit" style="justify-content:center;">发布评论</button>
+    </form>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="modal-author" role="dialog" aria-modal="true" aria-labelledby="mAuthorTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="mAuthorTitle">创作者档案</h3>
+    <p class="sub" id="mAuthorField">—</p>
+    <div id="mAuthorBody" style="font-size:14px;color:var(--ink-soft);line-height:1.8;"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  if(navToggle && nav){
+    navToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchMsg = document.getElementById('searchMsg');
+  var searchIndex = [
+    '给妈妈的一封没寄出的信','成都旧书店里的三代人','一个不想被定义的女性导演',
+    '用手机拍出电影感独白','凌晨四点的便利店','千元收音设备深度测评',
+    '未寄出的信','城市一分钟','沉默的大多数','沈叙白','林知遥','顾南舟','周衍','程野','苏未晚'
+  ];
+  function doSearch(){
+    var q = (searchInput && searchInput.value || '').trim();
+    if(!searchMsg) return;
+    if(!q){
+      searchMsg.textContent = '请输入关键词，例如「未寄出的信」或作者昵称。';
+      searchMsg.classList.add('show');
+      return;
+    }
+    var hits = searchIndex.filter(function(item){ return item.indexOf(q) !== -1; });
+    if(hits.length){
+      searchMsg.textContent = '找到 ' + hits.length + ' 条相关内容：' + hits.slice(0,5).join('、') + (hits.length > 5 ? ' 等' : '') + '。';
+    }else{
+      searchMsg.textContent = '暂未找到「' + q + '」相关内容，可尝试更短的关键词，或到社区话题中浏览。';
+    }
+    searchMsg.classList.add('show');
+  }
+  if(searchForm){
+    searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim().length >= 2){ doSearch(); }
+      else if(searchMsg){ searchMsg.classList.remove('show'); }
+    });
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var ic = likeBtn.querySelector('.ic');
+      var on = likeBtn.classList.toggle('on');
+      if(n){
+        var raw = n.textContent;
+        var num = parseFloat(raw);
+        if(!isNaN(num)){
+          n.textContent = on ? (num + 0.1).toFixed(1) + '万' : raw;
+        }
+      }
+      if(ic){ ic.textContent = on ? '♥' : '♡'; }
+      showToast(on ? '已点赞，感谢你的鼓励' : '已取消点赞');
+      return;
+    }
+
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on2 = favBtn.classList.toggle('on');
+      var ic2 = favBtn.querySelector('.ic');
+      if(ic2){ ic2.textContent = on2 ? '★' : '☆'; }
+      favBtn.lastChild.textContent = on2 ? ' 已收藏' : ' 收藏';
+      showToast(on2 ? '已收藏到你的影像清单' : '已取消收藏');
+      return;
+    }
+
+    /* ---------- 复制链接 ---------- */
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var text = '子与毋欲 · 原创影像品牌官方网站';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('页面信息已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('复制失败，可手动分享本页');
+        });
+      }else{
+        showToast('页面信息已复制，可分享给朋友');
+      }
+      return;
+    }
+  });
+
+  /* ---------- 弹窗控制 ---------- */
+  var lastFocus = null;
+  function openModal(id){
+    var m = document.getElementById('modal-' + id);
+    if(!m) return;
+    lastFocus = document.activeElement;
+    m.classList.add('open');
+    var first = m.querySelector('input,textarea,select,button');
+    if(first){ setTimeout(function(){ first.focus(); }, 60); }
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      var key = opener.getAttribute('data-open');
+      if(key === 'author'){
+        var name = opener.getAttribute('data-name') || '创作者';
+        var field = opener.getAttribute('data-field') || '';
+        var t = document.getElementById('mAuthorTitle');
+        var f = document.getElementById('mAuthorField');
+        var b = document.getElementById('mAuthorBody');
+        if(t) t.textContent = name;
+        if(f) f.textContent = field;
+        if(b) b.innerHTML = '长期与子与毋欲官方网站合作，参与多部原创影像的拍摄与制作。坚持在真实场景中完成记录，反对为情绪而设计情绪。<br><br>代表作品已收录于品牌影像档案库，可在「精品内容」板块查看。';
+        openModal('author');
+      }else{
+        openModal(key);
+      }
+      return;
+    }
+    if(e.target.closest('[data-close]')){ closeModals(); return; }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){ closeModals(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModals(); }
+  });
+
+  /* ---------- 表单提交（前端反馈） ---------- */
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('sfName').value.trim();
+      if(!name){ showToast('请先填写创作者昵称'); return; }
+      closeModals();
+      submitForm.reset();
+      showToast('投稿已提交，编辑团队将在三个工作日内联系你');
+    });
+  }
+  var commentForm = document.getElementById('commentForm');
+  if(commentForm){
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var text = document.getElementById('cfText').value.trim();
+      if(text.length < 5){ showToast('评论再具体一点点吧'); return; }
+      closeModals();
+      commentForm.reset();
+      showToast('评论已提交，审核通过后会展示在社区');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  }
+  onScroll();
+
+  /* ---------- 数据数字滚动 ---------- */
+  var counters = document.querySelectorAll('.count');
+  var counted = false;
+  function runCounters(){
+    if(counted) return;
+    counted = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-target'), 10) || 0;
+      var start = null;
+      var dur = 1200;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('en-US');
+        if(p < 1){ requestAnimationFrame(step); }
+        else{ el.textContent = target.toLocaleString('en-US'); }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window && counters.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ runCounters(); io.disconnect(); }
+      });
+    }, { threshold:0.4 });
+    io.observe(counters[0]);
+  }else{
+    runCounters();
+  }
+
+})();
+</script>
+</body>
+          </html>
